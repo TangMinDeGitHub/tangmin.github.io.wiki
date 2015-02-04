@@ -1,0 +1,1 @@
+Array.prototype.slice()可以将对象转化为数组
